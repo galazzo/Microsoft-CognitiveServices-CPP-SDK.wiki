@@ -1,8 +1,3 @@
-## Microsoft Cognitive Services C++ SDK
-
-***
-
-
 This repo is not an official SDK. The project is a wrapper to use Microsoft Cognitive Services in standard C++ as is currently not supported.
 
 The project provide full support to Computer Vision API. A wrapper to **gphoto2** will provide the full control digital cameras (**DSLR**), getting the raw shot and making manipulations with Computer Vision API.
@@ -14,7 +9,7 @@ The project provide full support to Computer Vision API. A wrapper to **gphoto2*
 ### Compile examples
 
 ***
-Because of the support to **gphoto2** you need some packages are required. In Ubuntu you can install :
+Because of the support to **gphoto2** you need some packages are required. In Ubuntu you can install:
 
 * apt-get install build-essential
 * apt-get install libcurl4-openssl-dev (libcurl)
